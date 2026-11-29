@@ -1,0 +1,41 @@
+.partners
+    max-width: 1240px
+    margin: 0 auto 60px
+    padding: 0 16px
+
+    &__list
+        display: grid
+        grid-template-columns: repeat(3, 1fr)
+        align-items: center
+        justify-items: center
+        row-gap: 20px
+        column-gap: 24px
+        list-style: none
+        margin: 0
+        padding: 0
+
+    &__item
+        display: flex
+        align-items: center
+        justify-content: center
+
+    &__logo
+        display: block
+        max-width: 100%
+        height: auto
+        filter: grayscale(100%)
+        opacity: 0.85
+        transition: opacity 0.2s ease, filter 0.2s ease
+
+        &:hover
+            filter: grayscale(0%)
+            opacity: 1
+
+    @media (min-width: 992px)
+        margin-bottom: 140px
+
+        &__list
+            display: flex
+            align-items: center
+            justify-content: space-between
+            gap: 32px

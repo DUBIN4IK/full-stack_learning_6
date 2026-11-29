@@ -1,0 +1,48 @@
+.button
+    display: inline-flex
+    align-items: center
+    justify-content: center
+    height: 64px
+    padding: 18px 30px
+    font-size: 20px
+    font-weight: 400
+    line-height: 1.4
+    white-space: nowrap
+    text-decoration: none
+    border-radius: 14px
+    border: 1px solid transparent
+    cursor: pointer
+    transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease
+
+    &:focus-visible
+        outline: 2px solid #191A23
+        outline-offset: 2px
+
+    &--primary
+        background-color: #191A23
+        color: #FFFFFF
+        border-color: #191A23
+
+        &:hover
+            background-color: #B9FF66
+            color: #000000
+            border-color: #B9FF66
+
+    &--secondary
+        background-color: transparent
+        color: #000000
+        border-color: #191A23
+
+        &:hover
+            background-color: #191A23
+            color: #FFFFFF
+
+    &--tertiary
+        background-color: #B9FF66
+        color: #000000
+        border-color: #B9FF66
+
+        &:hover
+            background-color: #191A23
+            color: #FFFFFF
+            border-color: #191A23

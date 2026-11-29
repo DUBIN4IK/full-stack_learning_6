@@ -1,0 +1,271 @@
+.footer
+    max-width: 1240px
+    margin: 0 auto
+    padding: 0 16px
+    box-sizing: border-box
+
+    *,
+    *::before,
+    *::after
+        box-sizing: border-box
+
+    &__inner
+        padding: 50px 20px 30px
+        background-color: #191A23
+        color: #FFFFFF
+        border-radius: 45px 45px 0 0
+
+    &__top
+        display: flex
+        flex-direction: column
+        align-items: center
+        gap: 37px
+        margin-bottom: 37px
+
+    &__logo
+        display: inline-flex
+        align-items: center
+
+        &:focus-visible
+            outline: 2px solid #B9FF66
+            outline-offset: 4px
+            border-radius: 6px
+
+        img
+            display: block
+            height: auto
+
+    &__list
+        display: flex
+        flex-direction: column
+        align-items: center
+        gap: 15px
+        list-style: none
+        margin: 0
+        padding: 0
+
+        a
+            color: #FFFFFF
+            text-decoration: none
+            font-size: 16px
+            line-height: 1.5
+            transition: color 0.2s ease
+
+            &:hover
+                color: #B9FF66
+
+            &:focus-visible
+                outline: 2px solid #B9FF66
+                outline-offset: 3px
+                border-radius: 4px
+
+    &__socials
+        display: flex
+        align-items: center
+        justify-content: center
+        gap: 20px
+        list-style: none
+        margin: 0
+        padding: 0
+
+        a
+            display: inline-flex
+            align-items: center
+            justify-content: center
+            width: 30px
+            height: 30px
+            border-radius: 50%
+            transition: transform 0.2s ease
+
+            &:hover
+                transform: scale(1.08)
+
+            &:focus-visible
+                outline: 2px solid #B9FF66
+                outline-offset: 3px
+
+        img
+            display: block
+            width: 100%
+            height: 100%
+
+    &__middle
+        display: flex
+        flex-direction: column
+        align-items: center
+        text-align: center
+        gap: 30px
+        padding-bottom: 37px
+        border-bottom: 1px solid #FFFFFF
+
+    &__contacts
+        display: flex
+        flex-direction: column
+        align-items: center
+        gap: 18px
+
+    &__contacts-title
+        display: inline-block
+        margin: 0
+        padding: 0 7px
+        background-color: #B9FF66
+        color: #000000
+        font-size: 18px
+        font-weight: 500
+        line-height: 1.25
+        border-radius: 7px
+
+    &__address
+        font-style: normal
+        font-size: 16px
+        line-height: 1.5
+        color: #FFFFFF
+
+        p
+            margin: 0 0 15px
+
+            &:last-child
+                margin-bottom: 0
+
+        a
+            color: #FFFFFF
+            text-decoration: none
+
+            &:hover
+                color: #B9FF66
+
+            &:focus-visible
+                outline: 2px solid #B9FF66
+                outline-offset: 3px
+                border-radius: 4px
+
+    &__subscribe
+        display: flex
+        flex-direction: column
+        gap: 20px
+        width: 100%
+        max-width: 634px
+        padding: 30px
+        background-color: #292A32
+        border-radius: 14px
+
+    &__input
+        width: 100%
+        min-width: 0
+        padding: 21px 25px
+        background-color: #292A32
+        border: 1px solid #FFFFFF
+        border-radius: 14px
+        font-family: inherit
+        font-size: 16px
+        line-height: 1.4
+        color: #FFFFFF
+
+        &::placeholder
+            color: #FFFFFF
+            opacity: 1
+
+        &:focus
+            outline: none
+            border-color: #B9FF66
+
+        &:focus-visible
+            outline: 2px solid #B9FF66
+            outline-offset: 2px
+
+    &__submit
+        width: 100%
+        flex-shrink: 0
+
+    &__bottom
+        display: flex
+        flex-direction: column
+        align-items: center
+        text-align: center
+        gap: 15px
+        padding-top: 30px
+        font-size: 16px
+        line-height: 1.5
+
+    &__copyright
+        margin: 0
+
+    &__policy
+        color: #FFFFFF
+        text-decoration: underline
+
+        &:hover
+            color: #B9FF66
+
+        &:focus-visible
+            outline: 2px solid #B9FF66
+            outline-offset: 3px
+            border-radius: 4px
+
+    @media (min-width: 992px)
+        &__inner
+            padding: 55px 60px 50px
+
+        &__top
+            flex-direction: row
+            justify-content: space-between
+            gap: 32px
+            margin-bottom: 66px
+
+        &__list
+            flex-direction: row
+            gap: 40px
+
+            a
+                font-size: 18px
+                text-decoration: underline
+                text-underline-offset: 4px
+
+        &__middle
+            flex-direction: row
+            align-items: flex-start
+            justify-content: space-between
+            text-align: left
+            gap: 40px
+            padding-bottom: 50px
+
+        &__contacts
+            align-items: flex-start
+            gap: 27px
+
+        &__contacts-title
+            font-size: 20px
+
+        &__address
+            font-size: 18px
+            line-height: 1.4
+
+            p
+                margin-bottom: 20px
+
+        &__subscribe
+            flex-direction: row
+            align-items: center
+            gap: 20px
+            padding: 58px 40px
+
+        &__input
+            flex: 1 1 0
+            width: auto
+            min-width: 0
+            padding: 22px 35px
+            font-size: 18px
+
+        &__submit
+            flex: 0 0 auto
+            width: auto
+            height: 68px
+            padding: 20px 35px
+
+        &__bottom
+            flex-direction: row
+            justify-content: flex-start
+            text-align: left
+            gap: 40px
+            padding-top: 50px
+            font-size: 18px

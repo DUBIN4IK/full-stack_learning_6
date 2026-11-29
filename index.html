@@ -1,0 +1,1106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Positivus landing page" />
+    <link
+      rel="icon"
+      href="./assets/icons/star.svg"
+      type="image/svg+xml"
+      sizes="any"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./dist/styles/style.min.css" />
+    <title>Positivus</title>
+  </head>
+  <body class="tw-min-h-screen">
+    <header class="header">
+      <div class="header__inner">
+        <a class="header__logo" href="#">
+          <img src="./assets/branding/logo-dark.svg" alt="Positivus" />
+        </a>
+
+        <nav class="header__nav" aria-label="Primary">
+          <ul class="header__list">
+            <li><a href="./pages/about.html">About us</a></li>
+            <li><a href="./pages/services.html">Services</a></li>
+            <li><a href="./pages/cases.html">Use Cases</a></li>
+            <li><a href="./pages/pricing.html">Pricing</a></li>
+            <li><a href="./pages/blog.html">Blog</a></li>
+          </ul>
+          <button class="button button--secondary header__cta" type="button">
+            Request a quote
+          </button>
+        </nav>
+
+        <button
+          class="header__burger"
+          type="button"
+          aria-label="Toggle menu"
+          aria-expanded="false"
+        >
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <h1 class="hero__title">
+          Navigating the digital landscape for success
+        </h1>
+        <img
+          class="hero__image"
+          src="./assets/illustrations/hero.svg"
+          alt="Digital marketing illustration with megaphone"
+        />
+        <p class="hero__description">
+          Our digital marketing agency helps businesses grow and succeed online
+          through a range of services including SEO, PPC, social media
+          marketing, and content creation.
+        </p>
+        <button class="button button--primary hero__button" type="button">
+          Book a consultation
+        </button>
+      </section>
+
+      <section class="partners" aria-label="Our partners">
+        <ul class="partners__list">
+          <li class="partners__item">
+            <img
+              class="partners__logo"
+              src="./assets/companies/amazon.svg"
+              alt="Amazon"
+            />
+          </li>
+          <li class="partners__item">
+            <img
+              class="partners__logo"
+              src="./assets/companies/dribbble.svg"
+              alt="Dribbble"
+            />
+          </li>
+          <li class="partners__item">
+            <img
+              class="partners__logo"
+              src="./assets/companies/hubspot.svg"
+              alt="HubSpot"
+            />
+          </li>
+          <li class="partners__item">
+            <img
+              class="partners__logo"
+              src="./assets/companies/notion.svg"
+              alt="Notion"
+            />
+          </li>
+          <li class="partners__item">
+            <img
+              class="partners__logo"
+              src="./assets/companies/netflix.svg"
+              alt="Netflix"
+            />
+          </li>
+          <li class="partners__item">
+            <img
+              class="partners__logo"
+              src="./assets/companies/zoomo.svg"
+              alt="Zoom"
+            />
+          </li>
+        </ul>
+      </section>
+
+      <section class="services" aria-labelledby="services-heading">
+        <div class="services__header">
+          <h2 id="services-heading" class="services__heading">Services</h2>
+          <p class="services__lead">
+            At our digital marketing agency, we offer a range of services to
+            help businesses grow and succeed online. These services include:
+          </p>
+        </div>
+
+        <div class="services__grid">
+          <article class="service-card service-card--light">
+            <div class="service-card__content">
+              <h3 class="service-card__title">
+                <span>Search engine</span>
+                <span>optimization</span>
+              </h3>
+              <a class="service-card__link" href="./pages/services.html#seo">
+                <span class="service-card__icon" aria-hidden="true">
+                  <img src="./assets/icons/source/arrow.svg" alt="" />
+                </span>
+                <span class="service-card__link-text">Learn more</span>
+              </a>
+            </div>
+            <img
+              class="service-card__image"
+              src="./assets/services/search-engine-optimization.png"
+              alt=""
+            />
+          </article>
+
+          <article class="service-card service-card--accent">
+            <div class="service-card__content">
+              <h3 class="service-card__title">
+                <span>Pay-per-click</span>
+                <span>advertising</span>
+              </h3>
+              <a class="service-card__link" href="./pages/services.html#ppc">
+                <span class="service-card__icon" aria-hidden="true">
+                  <img src="./assets/icons/source/arrow.svg" alt="" />
+                </span>
+                <span class="service-card__link-text">Learn more</span>
+              </a>
+            </div>
+            <img
+              class="service-card__image"
+              src="./assets/services/pay-per-click.png"
+              alt=""
+            />
+          </article>
+
+          <article class="service-card service-card--dark">
+            <div class="service-card__content">
+              <h3 class="service-card__title">
+                <span>Social media</span>
+                <span>marketing</span>
+              </h3>
+              <a class="service-card__link" href="./pages/services.html#smm">
+                <span class="service-card__icon" aria-hidden="true">
+                  <img src="./assets/icons/source/arrow.svg" alt="" />
+                </span>
+                <span class="service-card__link-text">Learn more</span>
+              </a>
+            </div>
+            <img
+              class="service-card__image"
+              src="./assets/services/social-media-marketing.png"
+              alt=""
+            />
+          </article>
+
+          <article class="service-card service-card--light">
+            <div class="service-card__content">
+              <h3 class="service-card__title">
+                <span>Email</span>
+                <span>marketing</span>
+              </h3>
+              <a class="service-card__link" href="./pages/services.html#email">
+                <span class="service-card__icon" aria-hidden="true">
+                  <img src="./assets/icons/source/arrow.svg" alt="" />
+                </span>
+                <span class="service-card__link-text">Learn more</span>
+              </a>
+            </div>
+            <img
+              class="service-card__image"
+              src="./assets/services/email-marketing.png"
+              alt=""
+            />
+          </article>
+
+          <article class="service-card service-card--accent">
+            <div class="service-card__content">
+              <h3 class="service-card__title">
+                <span>Content</span>
+                <span>creation</span>
+              </h3>
+              <a class="service-card__link" href="./pages/services.html#content">
+                <span class="service-card__icon" aria-hidden="true">
+                  <img src="./assets/icons/source/arrow.svg" alt="" />
+                </span>
+                <span class="service-card__link-text">Learn more</span>
+              </a>
+            </div>
+            <img
+              class="service-card__image"
+              src="./assets/services/content-creation.png"
+              alt=""
+            />
+          </article>
+
+          <article class="service-card service-card--dark">
+            <div class="service-card__content">
+              <h3 class="service-card__title">
+                <span>Analytics and</span>
+                <span>tracking</span>
+              </h3>
+              <a
+                class="service-card__link"
+                href="./pages/services.html#analytics"
+              >
+                <span class="service-card__icon" aria-hidden="true">
+                  <img src="./assets/icons/source/arrow.svg" alt="" />
+                </span>
+                <span class="service-card__link-text">Learn more</span>
+              </a>
+            </div>
+            <img
+              class="service-card__image"
+              src="./assets/services/analytics-tracking.png"
+              alt=""
+            />
+          </article>
+        </div>
+      </section>
+
+      <section class="cta" aria-labelledby="cta-heading">
+        <div class="cta__box">
+          <div class="cta__content">
+            <h2 id="cta-heading" class="cta__title">
+              Let’s make things happen
+            </h2>
+            <p class="cta__description">
+              Contact us today to learn more about how our digital marketing
+              services can help your business grow and succeed online.
+            </p>
+            <button class="button button--primary cta__button" type="button">
+              Get your free proposal
+            </button>
+          </div>
+          <img
+            class="cta__image"
+            src="./assets/illustrations/cta.svg"
+            alt=""
+          />
+        </div>
+      </section>
+
+      <section class="cases" aria-labelledby="cases-heading">
+        <div class="cases__header">
+          <h2 id="cases-heading" class="cases__heading">Case Studies</h2>
+          <p class="cases__lead">
+            Explore Real-Life Examples of Our Proven Digital Marketing Success
+            through Our Case Studies
+          </p>
+        </div>
+
+        <div class="cases__list">
+          <article class="case-card">
+            <p class="case-card__text">
+              For a local restaurant, we implemented a targeted PPC campaign
+              that resulted in a 50% increase in website traffic and a 25%
+              increase in sales.
+            </p>
+            <a class="case-card__link" href="./pages/cases.html#restaurant">
+              <span>Learn more</span>
+              <img
+                class="case-card__icon"
+                src="./assets/icons/source/arrow.svg"
+                alt=""
+                aria-hidden="true"
+              />
+            </a>
+          </article>
+
+          <article class="case-card">
+            <p class="case-card__text">
+              For a B2B software company, we developed an SEO strategy that
+              resulted in a first page ranking for key keywords and a 200%
+              increase in organic traffic.
+            </p>
+            <a class="case-card__link" href="./pages/cases.html#b2b">
+              <span>Learn more</span>
+              <img
+                class="case-card__icon"
+                src="./assets/icons/source/arrow.svg"
+                alt=""
+                aria-hidden="true"
+              />
+            </a>
+          </article>
+
+          <article class="case-card">
+            <p class="case-card__text">
+              For a national retail chain, we created a social media marketing
+              campaign that increased followers by 25% and generated a 20%
+              increase in online sales.
+            </p>
+            <a class="case-card__link" href="./pages/cases.html#retail">
+              <span>Learn more</span>
+              <img
+                class="case-card__icon"
+                src="./assets/icons/source/arrow.svg"
+                alt=""
+                aria-hidden="true"
+              />
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <section class="process" aria-labelledby="process-heading">
+        <div class="process__header">
+          <h2 id="process-heading" class="process__heading">
+            Our Working Process
+          </h2>
+          <p class="process__lead">
+            Step-by-Step Guide to Achieving Your Business Goals
+          </p>
+        </div>
+
+        <div class="process__list">
+          <article class="process-item is-open">
+            <h3 class="process-item__heading">
+              <button
+                class="process-item__trigger"
+                type="button"
+                aria-expanded="true"
+                aria-controls="process-panel-1"
+              >
+                <span class="process-item__meta">
+                  <span class="process-item__number">01</span>
+                  <span class="process-item__title">Consultation</span>
+                </span>
+                <span class="process-item__toggle" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div id="process-panel-1" class="process-item__panel">
+              <div class="process-item__body">
+                <p class="process-item__text">
+                  During the initial consultation, we will discuss your business
+                  goals and objectives, target audience, and current marketing
+                  efforts. This will allow us to understand your needs and
+                  tailor our services to best fit your requirements.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <article class="process-item">
+            <h3 class="process-item__heading">
+              <button
+                class="process-item__trigger"
+                type="button"
+                aria-expanded="false"
+                aria-controls="process-panel-2"
+              >
+                <span class="process-item__meta">
+                  <span class="process-item__number">02</span>
+                  <span class="process-item__title">
+                    Research and Strategy Development
+                  </span>
+                </span>
+                <span class="process-item__toggle" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div id="process-panel-2" class="process-item__panel" hidden>
+              <div class="process-item__body">
+                <p class="process-item__text">
+                  We conduct market, competitor, and keyword research to build a
+                  clear roadmap and channel strategy aligned with your growth
+                  targets.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <article class="process-item">
+            <h3 class="process-item__heading">
+              <button
+                class="process-item__trigger"
+                type="button"
+                aria-expanded="false"
+                aria-controls="process-panel-3"
+              >
+                <span class="process-item__meta">
+                  <span class="process-item__number">03</span>
+                  <span class="process-item__title">Implementation</span>
+                </span>
+                <span class="process-item__toggle" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div id="process-panel-3" class="process-item__panel" hidden>
+              <div class="process-item__body">
+                <p class="process-item__text">
+                  Our specialists launch campaigns, optimize landing pages, and
+                  set up tracking so every channel works together smoothly.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <article class="process-item">
+            <h3 class="process-item__heading">
+              <button
+                class="process-item__trigger"
+                type="button"
+                aria-expanded="false"
+                aria-controls="process-panel-4"
+              >
+                <span class="process-item__meta">
+                  <span class="process-item__number">04</span>
+                  <span class="process-item__title">
+                    Monitoring and Optimization
+                  </span>
+                </span>
+                <span class="process-item__toggle" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div id="process-panel-4" class="process-item__panel" hidden>
+              <div class="process-item__body">
+                <p class="process-item__text">
+                  We continuously track performance metrics, test variations,
+                  and refine targeting and budgets to improve return on spend.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <article class="process-item">
+            <h3 class="process-item__heading">
+              <button
+                class="process-item__trigger"
+                type="button"
+                aria-expanded="false"
+                aria-controls="process-panel-5"
+              >
+                <span class="process-item__meta">
+                  <span class="process-item__number">05</span>
+                  <span class="process-item__title">
+                    Reporting and Communication
+                  </span>
+                </span>
+                <span class="process-item__toggle" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div id="process-panel-5" class="process-item__panel" hidden>
+              <div class="process-item__body">
+                <p class="process-item__text">
+                  You receive transparent reports with key insights, clear next
+                  steps, and regular check-ins so you always know how things
+                  perform.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <article class="process-item">
+            <h3 class="process-item__heading">
+              <button
+                class="process-item__trigger"
+                type="button"
+                aria-expanded="false"
+                aria-controls="process-panel-6"
+              >
+                <span class="process-item__meta">
+                  <span class="process-item__number">06</span>
+                  <span class="process-item__title">
+                    Continual Improvement
+                  </span>
+                </span>
+                <span class="process-item__toggle" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div id="process-panel-6" class="process-item__panel" hidden>
+              <div class="process-item__body">
+                <p class="process-item__text">
+                  As your business evolves, we scale successful channels and
+                  adapt the strategy to sustain long-term growth.
+                </p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="team" aria-labelledby="team-heading">
+        <div class="team__header">
+          <h2 id="team-heading" class="team__heading">Team</h2>
+          <p class="team__lead">
+            Meet the skilled and experienced team behind our successful digital
+            marketing strategies
+          </p>
+        </div>
+
+        <div class="team__grid">
+          <article class="team-card">
+            <div class="team-card__top">
+              <div class="team-card__avatar">
+                <img
+                  src="./assets/team/team.png"
+                  alt="John Smith, CEO and Founder"
+                />
+              </div>
+              <div class="team-card__info">
+                <h3 class="team-card__name">John Smith</h3>
+                <p class="team-card__role">CEO and Founder</p>
+              </div>
+              <a
+                class="team-card__social"
+                href="#"
+                aria-label="John Smith on LinkedIn"
+              >
+                <img
+                  src="./assets/icons/source/linkedin-circle.svg"
+                  alt=""
+                  aria-hidden="true"
+                />
+              </a>
+            </div>
+            <p class="team-card__bio">
+              10+ years of experience in digital marketing. Expertise in SEO,
+              PPC, and content strategy
+            </p>
+          </article>
+
+          <article class="team-card">
+            <div class="team-card__top">
+              <div class="team-card__avatar">
+                <img
+                  src="./assets/team/team.png"
+                  alt="Jane Doe, Director of Operations"
+                />
+              </div>
+              <div class="team-card__info">
+                <h3 class="team-card__name">Jane Doe</h3>
+                <p class="team-card__role">Director of Operations</p>
+              </div>
+              <a
+                class="team-card__social"
+                href="#"
+                aria-label="Jane Doe on LinkedIn"
+              >
+                <img
+                  src="./assets/icons/source/linkedin-circle.svg"
+                  alt=""
+                  aria-hidden="true"
+                />
+              </a>
+            </div>
+            <p class="team-card__bio">
+              7+ years of experience in project management and team leadership.
+              Strong organizational and communication skills
+            </p>
+          </article>
+
+          <article class="team-card">
+            <div class="team-card__top">
+              <div class="team-card__avatar">
+                <img
+                  src="./assets/team/team.png"
+                  alt="Michael Brown, Senior SEO Specialist"
+                />
+              </div>
+              <div class="team-card__info">
+                <h3 class="team-card__name">Michael Brown</h3>
+                <p class="team-card__role">Senior SEO Specialist</p>
+              </div>
+              <a
+                class="team-card__social"
+                href="#"
+                aria-label="Michael Brown on LinkedIn"
+              >
+                <img
+                  src="./assets/icons/source/linkedin-circle.svg"
+                  alt=""
+                  aria-hidden="true"
+                />
+              </a>
+            </div>
+            <p class="team-card__bio">
+              5+ years of experience in SEO and content creation. Proficient in
+              keyword research and on-page optimization
+            </p>
+          </article>
+
+          <article class="team-card">
+            <div class="team-card__top">
+              <div class="team-card__avatar">
+                <img
+                  src="./assets/team/team.png"
+                  alt="Emily Johnson, PPC Manager"
+                />
+              </div>
+              <div class="team-card__info">
+                <h3 class="team-card__name">Emily Johnson</h3>
+                <p class="team-card__role">PPC Manager</p>
+              </div>
+              <a
+                class="team-card__social"
+                href="#"
+                aria-label="Emily Johnson on LinkedIn"
+              >
+                <img
+                  src="./assets/icons/source/linkedin-circle.svg"
+                  alt=""
+                  aria-hidden="true"
+                />
+              </a>
+            </div>
+            <p class="team-card__bio">
+              3+ years of experience in paid search advertising. Skilled in
+              campaign management and performance analysis
+            </p>
+          </article>
+
+          <article class="team-card">
+            <div class="team-card__top">
+              <div class="team-card__avatar">
+                <img
+                  src="./assets/team/team.png"
+                  alt="Brian Williams, Social Media Specialist"
+                />
+              </div>
+              <div class="team-card__info">
+                <h3 class="team-card__name">Brian Williams</h3>
+                <p class="team-card__role">Social Media Specialist</p>
+              </div>
+              <a
+                class="team-card__social"
+                href="#"
+                aria-label="Brian Williams on LinkedIn"
+              >
+                <img
+                  src="./assets/icons/source/linkedin-circle.svg"
+                  alt=""
+                  aria-hidden="true"
+                />
+              </a>
+            </div>
+            <p class="team-card__bio">
+              4+ years of experience in social media marketing. Proficient in
+              creating and scheduling content, analyzing metrics, and building
+              engagement
+            </p>
+          </article>
+
+          <article class="team-card">
+            <div class="team-card__top">
+              <div class="team-card__avatar">
+                <img
+                  src="./assets/team/team.png"
+                  alt="Sarah Kim, Content Creator"
+                />
+              </div>
+              <div class="team-card__info">
+                <h3 class="team-card__name">Sarah Kim</h3>
+                <p class="team-card__role">Content Creator</p>
+              </div>
+              <a
+                class="team-card__social"
+                href="#"
+                aria-label="Sarah Kim on LinkedIn"
+              >
+                <img
+                  src="./assets/icons/source/linkedin-circle.svg"
+                  alt=""
+                  aria-hidden="true"
+                />
+              </a>
+            </div>
+            <p class="team-card__bio">
+              2+ years of experience in writing and editing. Skilled in creating
+              compelling, SEO-optimized content for various industries
+            </p>
+          </article>
+        </div>
+
+        <div class="team__footer">
+          <button class="button button--primary team__button" type="button">
+            See all team
+          </button>
+        </div>
+      </section>
+
+      <section class="testimonials" aria-labelledby="testimonials-heading">
+        <div class="testimonials__header">
+          <h2 id="testimonials-heading" class="testimonials__heading">
+            Testimonials
+          </h2>
+          <p class="testimonials__lead">
+            Hear from Our Satisfied Clients: Read Our Testimonials to Learn More
+            about Our Digital Marketing Services
+          </p>
+        </div>
+
+        <div class="testimonials__box">
+          <div class="testimonials__track" role="region" aria-label="Client testimonials">
+            <article class="testimonial-card is-active">
+              <blockquote class="testimonial-card__quote">
+                <p>
+                  “We have been working with Positivus for the past year and
+                  have seen a significant increase in website traffic and leads
+                  as a result of their efforts. The team is professional,
+                  responsive, and truly cares about the success of our
+                  business. We highly recommend Positivus to any company
+                  looking to grow their online presence.”
+                </p>
+              </blockquote>
+              <footer class="testimonial-card__author">
+                <span class="testimonial-card__name">John Smith</span>
+                <span class="testimonial-card__role">
+                  Marketing Director at XYZ Corp
+                </span>
+              </footer>
+            </article>
+
+            <article class="testimonial-card">
+              <blockquote class="testimonial-card__quote">
+                <p>
+                  “Positivus completely transformed our paid search and SEO
+                  pipeline. Every campaign is backed by clear analytics, fast
+                  iteration, and measurable revenue growth.”
+                </p>
+              </blockquote>
+              <footer class="testimonial-card__author">
+                <span class="testimonial-card__name">Jane Doe</span>
+                <span class="testimonial-card__role">
+                  VP of Growth at BrightWave
+                </span>
+              </footer>
+            </article>
+
+            <article class="testimonial-card">
+              <blockquote class="testimonial-card__quote">
+                <p>
+                  “Working with the Positivus team has been seamless from day
+                  one. They helped us align our content and social strategy with
+                  real business outcomes.”
+                </p>
+              </blockquote>
+              <footer class="testimonial-card__author">
+                <span class="testimonial-card__name">Michael Brown</span>
+                <span class="testimonial-card__role">
+                  Head of Digital at Northstar
+                </span>
+              </footer>
+            </article>
+
+            <article class="testimonial-card">
+              <blockquote class="testimonial-card__quote">
+                <p>
+                  “Their structured approach to optimization and regular
+                  reporting gave us full confidence in our marketing budget and
+                  consistent lead quality.”
+                </p>
+              </blockquote>
+              <footer class="testimonial-card__author">
+                <span class="testimonial-card__name">Emily Johnson</span>
+                <span class="testimonial-card__role">
+                  CMO at UrbanScale
+                </span>
+              </footer>
+            </article>
+
+            <article class="testimonial-card">
+              <blockquote class="testimonial-card__quote">
+                <p>
+                  “From strategy to execution, Positivus delivers thoughtful
+                  work and practical recommendations that move the needle quickly.”
+                </p>
+              </blockquote>
+              <footer class="testimonial-card__author">
+                <span class="testimonial-card__name">Brian Williams</span>
+                <span class="testimonial-card__role">
+                  Founder at PeakRetail
+                </span>
+              </footer>
+            </article>
+          </div>
+
+          <div class="testimonials__controls">
+            <button
+              class="testimonials__arrow testimonials__arrow--prev"
+              type="button"
+              aria-label="Previous testimonial"
+            >
+              <img
+                src="./assets/icons/source/testimonial-arrow-left.svg"
+                alt=""
+                aria-hidden="true"
+              />
+            </button>
+
+            <div class="testimonials__dots" role="tablist" aria-label="Choose testimonial">
+              <button
+                class="testimonials__dot is-active"
+                type="button"
+                role="tab"
+                aria-selected="true"
+                aria-label="Testimonial 1"
+              >
+                <img
+                  src="./assets/icons/source/testimonial-stars.svg"
+                  alt=""
+                  aria-hidden="true"
+                />
+              </button>
+              <button
+                class="testimonials__dot"
+                type="button"
+                role="tab"
+                aria-selected="false"
+                aria-label="Testimonial 2"
+              >
+                <img
+                  src="./assets/icons/source/testimonial-stars.svg"
+                  alt=""
+                  aria-hidden="true"
+                />
+              </button>
+              <button
+                class="testimonials__dot"
+                type="button"
+                role="tab"
+                aria-selected="false"
+                aria-label="Testimonial 3"
+              >
+                <img
+                  src="./assets/icons/source/testimonial-stars.svg"
+                  alt=""
+                  aria-hidden="true"
+                />
+              </button>
+              <button
+                class="testimonials__dot"
+                type="button"
+                role="tab"
+                aria-selected="false"
+                aria-label="Testimonial 4"
+              >
+                <img
+                  src="./assets/icons/source/testimonial-stars.svg"
+                  alt=""
+                  aria-hidden="true"
+                />
+              </button>
+              <button
+                class="testimonials__dot"
+                type="button"
+                role="tab"
+                aria-selected="false"
+                aria-label="Testimonial 5"
+              >
+                <img
+                  src="./assets/icons/source/testimonial-stars.svg"
+                  alt=""
+                  aria-hidden="true"
+                />
+              </button>
+            </div>
+
+            <button
+              class="testimonials__arrow testimonials__arrow--next"
+              type="button"
+              aria-label="Next testimonial"
+            >
+              <img
+                src="./assets/icons/source/testimonial-arrow-right.svg"
+                alt=""
+                aria-hidden="true"
+              />
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact" aria-labelledby="contact-heading">
+        <div class="contact__header">
+          <h2 id="contact-heading" class="contact__heading">Contact Us</h2>
+          <p class="contact__lead">
+            Connect with Us: Let’s Discuss Your Digital Marketing Needs
+          </p>
+        </div>
+
+        <div class="contact__box">
+          <form class="contact__form" action="#" method="post">
+            <fieldset class="contact__choices">
+              <legend class="visually-hidden">Inquiry type</legend>
+
+              <label class="contact__radio">
+                <input
+                  type="radio"
+                  name="inquiry_type"
+                  value="say-hi"
+                  checked
+                />
+                <span class="contact__radio-mark" aria-hidden="true"></span>
+                <span>Say Hi</span>
+              </label>
+
+              <label class="contact__radio">
+                <input
+                  type="radio"
+                  name="inquiry_type"
+                  value="get-a-quote"
+                />
+                <span class="contact__radio-mark" aria-hidden="true"></span>
+                <span>Get a Quote</span>
+              </label>
+            </fieldset>
+
+            <div class="contact__fields">
+              <div class="contact__field">
+                <label class="contact__label" for="contact-name">Name</label>
+                <input
+                  id="contact-name"
+                  class="contact__input"
+                  type="text"
+                  name="name"
+                  placeholder="Name"
+                  autocomplete="name"
+                />
+              </div>
+
+              <div class="contact__field">
+                <label class="contact__label" for="contact-email">
+                  Email*
+                </label>
+                <input
+                  id="contact-email"
+                  class="contact__input"
+                  type="email"
+                  name="email"
+                  placeholder="Email"
+                  autocomplete="email"
+                  required
+                />
+              </div>
+
+              <div class="contact__field">
+                <label class="contact__label" for="contact-message">
+                  Message*
+                </label>
+                <textarea
+                  id="contact-message"
+                  class="contact__textarea"
+                  name="message"
+                  placeholder="Message"
+                  rows="5"
+                  required
+                ></textarea>
+              </div>
+            </div>
+
+            <button
+              class="button button--primary contact__submit"
+              type="submit"
+            >
+              Send Message
+            </button>
+          </form>
+
+          <img
+            class="contact__image"
+            src="./assets/illustrations/contact.svg"
+            alt=""
+            aria-hidden="true"
+          />
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer__inner">
+        <div class="footer__top">
+          <a class="footer__logo" href="#">
+            <img src="./assets/branding/logo-light.svg" alt="Positivus" />
+          </a>
+
+          <nav class="footer__nav" aria-label="Footer">
+            <ul class="footer__list">
+              <li><a href="./pages/about.html">About us</a></li>
+              <li><a href="./pages/services.html">Services</a></li>
+              <li><a href="./pages/cases.html">Use Cases</a></li>
+              <li><a href="./pages/pricing.html">Pricing</a></li>
+              <li><a href="./pages/blog.html">Blog</a></li>
+            </ul>
+          </nav>
+
+          <ul class="footer__socials" aria-label="Social media">
+            <li>
+              <a href="#" aria-label="LinkedIn">
+                <img
+                  src="./assets/icons/source/linkedin-circle.svg"
+                  alt=""
+                  aria-hidden="true"
+                />
+              </a>
+            </li>
+            <li>
+              <a href="#" aria-label="Facebook">
+                <img
+                  src="./assets/icons/source/facebook-circle.svg"
+                  alt=""
+                  aria-hidden="true"
+                />
+              </a>
+            </li>
+            <li>
+              <a href="#" aria-label="Twitter">
+                <img
+                  src="./assets/icons/source/twitter-circle.svg"
+                  alt=""
+                  aria-hidden="true"
+                />
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer__middle">
+          <div class="footer__contacts">
+            <h2 class="footer__contacts-title">Contact us:</h2>
+            <address class="footer__address">
+              <p>
+                Email:
+                <a href="mailto:info@positivus.com">info@positivus.com</a>
+              </p>
+              <p>
+                Phone: <a href="tel:5555678901">555-567-8901</a>
+              </p>
+              <p>
+                Address: 1234 Main St
+                <br />
+                Moonstone City, Stardust State 12345
+              </p>
+            </address>
+          </div>
+
+          <form class="footer__subscribe" action="#" method="post">
+            <label class="visually-hidden" for="footer-email">
+              Email address
+            </label>
+            <input
+              id="footer-email"
+              class="footer__input"
+              type="email"
+              name="email"
+              placeholder="Email"
+              autocomplete="email"
+              required
+            />
+            <button
+              class="button button--tertiary footer__submit"
+              type="submit"
+            >
+              Subscribe to news
+            </button>
+          </form>
+        </div>
+
+        <div class="footer__bottom">
+          <p class="footer__copyright">
+            © 2026 Positivus. All Rights Reserved.
+          </p>
+          <a class="footer__policy" href="./pages/privacy.html">
+            Privacy Policy
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./dist/scripts/main.min.js" defer></script>
+  </body>
+</html>

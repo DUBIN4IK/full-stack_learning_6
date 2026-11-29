@@ -1,0 +1,137 @@
+.header
+    position: relative
+    padding: 20px 16px
+    box-sizing: border-box
+
+    *,
+    *::before,
+    *::after
+        box-sizing: border-box
+
+    &__inner
+        display: flex
+        align-items: center
+        justify-content: space-between
+        gap: 12px
+        max-width: 1240px
+        margin: 0 auto
+
+    &__logo
+        display: inline-flex
+        align-items: center
+        flex-shrink: 0
+
+        img
+            max-width: 140px
+            height: auto
+            display: block
+
+    &__burger
+        display: inline-flex
+        flex-direction: column
+        justify-content: center
+        gap: 5px
+        width: 40px
+        height: 40px
+        padding: 8px
+        background: transparent
+        border: none
+        cursor: pointer
+        flex-shrink: 0
+
+        span
+            display: block
+            width: 100%
+            height: 2px
+            background-color: #191A23
+            transition: transform 0.2s ease, opacity 0.2s ease
+
+    &.is-open &__burger
+        span:nth-child(1)
+            transform: translateY(7px) rotate(45deg)
+
+        span:nth-child(2)
+            opacity: 0
+
+        span:nth-child(3)
+            transform: translateY(-7px) rotate(-45deg)
+
+    &__nav
+        display: none
+        position: absolute
+        top: 100%
+        left: 0
+        right: 0
+        width: 100%
+        background-color: #FFFFFF
+        padding: 24px 16px
+        border-bottom: 1px solid #191A23
+        z-index: 20
+
+    &.is-open &__nav
+        display: flex
+        flex-direction: column
+        align-items: stretch
+        gap: 20px
+
+    &__list
+        display: flex
+        flex-direction: column
+        gap: 14px
+        list-style: none
+        margin: 0
+        padding: 0
+
+        a
+            display: inline-block
+            text-decoration: none
+            color: #000000
+            font-size: 18px
+            line-height: 1.5
+            white-space: nowrap
+
+    &__list a:focus-visible,
+    &__logo:focus-visible,
+    &__burger:focus-visible
+        outline: 2px solid #191A23
+        outline-offset: 2px
+        border-radius: 4px
+
+    &__cta
+        width: 100%
+        max-width: 100%
+        align-self: center
+
+    @media (min-width: 992px)
+        padding: 30px 16px
+
+        &__logo img
+            max-width: none
+
+        &__burger
+            display: none
+
+        &__nav
+            position: static
+            display: flex
+            align-items: center
+            gap: 40px
+            padding: 0
+            background: transparent
+            border: none
+            width: auto
+
+        &.is-open &__nav
+            flex-direction: row
+            align-items: center
+            gap: 40px
+
+        &__list
+            flex-direction: row
+            align-items: center
+            gap: 32px
+
+        &__cta
+            width: auto
+            max-width: none
+            align-self: auto
