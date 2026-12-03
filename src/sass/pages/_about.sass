@@ -1,0 +1,356 @@
+@use "../lib" as *
+
+.about-page
+  max-width: 77.5rem
+  margin: 0 auto
+  padding: 1.5rem 1.25rem 5rem
+
+  > section + section
+    margin-top: 6rem
+
+  @media (max-width: 767.98px)
+    padding-bottom: 3.5rem
+
+    > section + section
+      margin-top: 4rem
+
+// 1. Hero / Together for Success
+.about-hero
+  &__box
+    display: grid
+    grid-template-columns: 1.15fr 0.85fr
+    align-items: center
+    gap: 3rem
+    padding: 3.75rem
+    border-radius: 2.8125rem
+    background-color: #F3F3F3
+
+  &__title
+    margin: 0 0 1.5rem
+    color: #191A23
+    font-size: clamp(2.25rem, 4.5vw, 3.75rem)
+    font-weight: 500
+    line-height: 1.15
+
+  &__text
+    max-width: 31rem
+    margin: 0
+    color: #191A23
+    font-size: 1.125rem
+    line-height: 1.5
+
+  &__media
+    display: flex
+    justify-content: center
+    align-items: center
+
+    img,
+    svg
+      width: 100%
+      max-width: 26rem
+      height: auto
+
+  @media (max-width: 991.98px)
+    &__box
+      grid-template-columns: 1fr
+      padding: 2.5rem 1.75rem
+      border-radius: 2rem
+      gap: 2rem
+
+// 2. Our Impact In Numbers
+.impact
+  &__list
+    display: grid
+    grid-template-columns: repeat(5, 1fr)
+    margin: 0
+    padding: 0
+    list-style: none
+
+  &__item
+    position: relative
+    display: flex
+    flex-direction: column
+    gap: 0.5rem
+    padding: 1.25rem 1.5rem
+    border-top: 1px solid #191A23
+
+    &::before
+      content: ""
+      position: absolute
+      top: -1px
+      left: 0
+      width: 1.75rem
+      height: 1.75rem
+      border-top: 1px solid #191A23
+      border-left: 1px solid #191A23
+      border-top-left-radius: 1.25rem
+      background-color: #FFFFFF
+
+  &__value
+    color: #191A23
+    font-size: clamp(2rem, 3.2vw, 2.5rem)
+    font-weight: 600
+    line-height: 1.15
+
+  &__label
+    color: #191A23
+    font-size: 1rem
+    line-height: 1.35
+
+  @media (max-width: 991.98px)
+    &__list
+      grid-template-columns: repeat(2, 1fr)
+      gap: 1.25rem
+
+  @media (max-width: 575.98px)
+    &__list
+      grid-template-columns: 1fr
+
+// 3. Our Journey
+.journey
+  &__list
+    display: flex
+    flex-direction: column
+    gap: 2.25rem
+    margin: 0
+    padding: 0
+    list-style: none
+
+  &__step
+    display: grid
+    grid-template-columns: 11rem minmax(0, 38rem)
+    align-items: flex-start
+    gap: 2rem
+
+    &--reverse
+      justify-content: end
+      grid-template-columns: 11rem minmax(0, 38rem)
+
+  &__year
+    padding-top: 0.75rem
+    color: #191A23
+    font-size: clamp(2rem, 3vw, 2.75rem)
+    font-weight: 600
+    line-height: 1.1
+
+  &__card
+    position: relative
+    display: flex
+    flex-direction: column
+    gap: 1rem
+    padding: 2.25rem 2.5rem 2.25rem 4.25rem
+    border-radius: 2.5rem
+    background-color: #191A23
+    color: #FFFFFF
+
+    &::before
+      content: ""
+      position: absolute
+      top: 2.35rem
+      left: 2rem
+      width: 1.25rem
+      height: 1.25rem
+      background-color: #B9FF66
+      clip-path: polygon(50% 0%, 63% 37%, 100% 50%, 63% 63%, 50% 100%, 37% 63%, 0% 50%, 37% 37%)
+
+  &__card-title
+    margin: 0
+    color: #FFFFFF
+    font-size: 1.5rem
+    font-weight: 500
+    line-height: 1.25
+
+  &__card-text
+    margin: 0
+    color: #F3F3F3
+    font-size: 1rem
+    line-height: 1.5
+
+  @media (max-width: 991.98px)
+    &__step,
+    &__step--reverse
+      grid-template-columns: 1fr
+      justify-content: stretch
+      gap: 0.75rem
+
+    &__card
+      padding: 1.75rem 1.5rem 1.75rem 3.25rem
+      border-radius: 1.75rem
+
+      &::before
+        top: 1.9rem
+        left: 1.35rem
+
+// 4. Core Values
+.values
+  &__grid
+    display: grid
+    grid-template-columns: repeat(2, 1fr)
+    gap: 2rem
+
+  &__card
+    display: flex
+    flex-direction: column
+    justify-content: space-between
+    gap: 1.25rem
+    padding: 2.25rem 2.5rem
+    border: 1px solid #191A23
+    border-radius: 2.5rem
+    background-color: #FFFFFF
+    box-shadow: 0 5px 0 #191A23
+
+  &__title
+    margin: 0
+    padding-bottom: 1.25rem
+    border-bottom: 1px solid #191A23
+    color: #191A23
+    font-size: 1.625rem
+    font-weight: 500
+    line-height: 1.25
+
+  &__text
+    margin: 0
+    color: #191A23
+    font-size: 1.0625rem
+    line-height: 1.5
+
+  @media (max-width: 767.98px)
+    &__grid
+      grid-template-columns: 1fr
+      gap: 1.5rem
+
+    &__card
+      padding: 1.75rem
+      border-radius: 1.75rem
+
+// 5. Quote Banner
+.quote-banner
+  &__box
+    position: relative
+    display: grid
+    grid-template-columns: 0.75fr 1.25fr
+    align-items: center
+    gap: 2.5rem
+    padding: 3.5rem 4rem
+    border-radius: 2.8125rem
+    background-color: #191A23
+    color: #FFFFFF
+    overflow: hidden
+
+  &__decor
+    min-height: 12rem
+    background: radial-gradient(circle at 35% 50%, rgba(185, 255, 102, 0.22), transparent 65%)
+
+  &__quote
+    margin: 0
+
+    p
+      margin: 0 0 1.5rem
+      color: #FFFFFF
+      font-size: clamp(1.25rem, 2.2vw, 1.75rem)
+      font-weight: 400
+      line-height: 1.4
+
+  &__author
+    color: #B9FF66
+    font-size: 1.125rem
+    font-style: normal
+    font-weight: 500
+
+  @media (max-width: 991.98px)
+    &__box
+      grid-template-columns: 1fr
+      padding: 2.25rem 1.75rem
+      border-radius: 2rem
+      gap: 1.5rem
+
+    &__decor
+      display: none
+
+// 6. Awards & Recognition
+.awards
+  &__grid
+    display: grid
+    grid-template-columns: repeat(4, 1fr)
+    gap: 1.5rem
+
+  &__card
+    display: flex
+    flex-direction: column
+    gap: 1rem
+    padding: 2rem 1.75rem
+    border-radius: 2rem
+    background-color: #F3F3F3
+
+  &__badge
+    width: 4.5rem
+    height: 4.5rem
+    margin-bottom: 0.5rem
+
+  &__title
+    margin: 0
+    color: #191A23
+    font-size: 1.25rem
+    font-weight: 600
+    line-height: 1.3
+
+  &__text
+    margin: 0
+    color: #191A23
+    font-size: 0.95rem
+    line-height: 1.5
+
+  @media (max-width: 1199.98px)
+    &__grid
+      grid-template-columns: repeat(2, 1fr)
+
+  @media (max-width: 575.98px)
+    &__grid
+      grid-template-columns: 1fr
+
+// 7. Join Our Team (CTA)
+.join-team
+  &__box
+    display: grid
+    grid-template-columns: 1.15fr 0.85fr
+    align-items: center
+    gap: 2.5rem
+    padding: 3.5rem 4rem
+    border: 1px solid #191A23
+    border-radius: 2.8125rem
+    background-color: #B9FF66
+    box-shadow: 0 5px 0 #191A23
+
+  &__content
+    max-width: 34rem
+
+  &__title
+    margin: 0 0 1.25rem
+    color: #191A23
+    font-size: clamp(1.75rem, 3vw, 2.25rem)
+    font-weight: 500
+    line-height: 1.2
+
+  &__text
+    margin: 0 0 2rem
+    color: #191A23
+    font-size: 1.125rem
+    line-height: 1.5
+
+  &__media
+    display: flex
+    justify-content: center
+    align-items: center
+
+    img,
+    svg
+      width: 100%
+      max-width: 22rem
+      height: auto
+
+  @media (max-width: 991.98px)
+    &__box
+      grid-template-columns: 1fr
+      padding: 2.25rem 1.75rem
+      border-radius: 2rem
+      gap: 2rem
