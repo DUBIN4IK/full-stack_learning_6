@@ -1,5 +1,6 @@
 import "bootstrap/js/dist/collapse";
 import "bootstrap/js/dist/carousel";
+import { initCasesCarousel } from "./cases-carousel";
 
 const header = document.querySelector('.header');
 const burger = document.querySelector('.header__burger');
@@ -75,3 +76,5 @@ if (testimonialsSection) {
 
   window.addEventListener('resize', () => updateCarousel(currentIndex));
 }
+
+initCasesCarousel();

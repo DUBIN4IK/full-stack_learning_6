@@ -1,0 +1,580 @@
+@use "../lib" as *
+
+.cases-page
+  max-width: 77.5rem
+  margin: 0 auto
+  padding: 1.5rem 1.25rem 5rem
+  overflow-x: clip
+
+  > section + section
+    margin-top: 6rem
+
+  @media (max-width: 991.98px)
+    > section + section
+      margin-top: 4.5rem
+
+  @media (max-width: 767.98px)
+    padding: 1rem 1rem 3.5rem
+
+    > section + section
+      margin-top: 3.5rem
+
+  @media (max-width: 575.98px)
+    padding: 0.75rem 0.875rem 3rem
+
+    > section + section
+      margin-top: 3rem
+
+// 1. Hero
+.cases-hero
+  &__box
+    display: grid
+    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr)
+    align-items: center
+    gap: 3rem
+    padding: 3.5rem 3.75rem
+    border-radius: 2.8125rem
+    background-color: #F3F3F3
+
+  &__media
+    display: flex
+    justify-content: center
+    align-items: center
+    min-width: 0
+
+    img,
+    svg
+      width: 100%
+      max-width: 26rem
+      height: auto
+
+  &__content
+    min-width: 0
+
+  &__title
+    margin: 0 0 1.25rem
+    color: #191A23
+    font-size: clamp(2.125rem, 4vw, 3.5rem)
+    font-weight: 500
+    line-height: 1.15
+
+  &__text
+    max-width: 34rem
+    margin: 0
+    color: #191A23
+    font-size: 1.125rem
+    line-height: 1.5
+
+  @media (max-width: 991.98px)
+    &__box
+      grid-template-columns: minmax(0, 1fr)
+      padding: 2.25rem 1.75rem
+      border-radius: 2rem
+      gap: 2rem
+
+    &__media
+      order: -1
+
+  @media (max-width: 767.98px)
+    &__box
+      display: flex
+      flex-direction: column
+      align-items: stretch
+      padding: 0
+      border-radius: 0
+      background-color: transparent
+      gap: 1.5rem
+
+    &__content
+      display: contents
+
+    &__title
+      order: 1
+      margin: 0
+
+    &__media
+      order: 2
+
+      img,
+      svg
+        max-width: 21rem
+
+    &__text
+      order: 3
+      max-width: none
+      font-size: 1rem
+
+// 2. Featured Success Story
+.featured-story
+  &__box
+    display: grid
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr)
+    align-items: center
+    gap: 3rem
+    padding: 3.5rem 3.75rem
+    border-radius: 2.8125rem
+    background-color: #191A23
+    color: #FFFFFF
+
+  &__content
+    display: flex
+    flex-direction: column
+    align-items: flex-start
+    gap: 1.5rem
+    min-width: 0
+
+  &__label
+    display: inline-flex
+    align-items: center
+    gap: 0.625rem
+
+  &__star
+    display: none
+    width: 1.25rem
+    height: 1.25rem
+    flex-shrink: 0
+
+  &__badge
+    display: inline-block
+    padding: 0.25rem 0.625rem
+    border-radius: 0.45rem
+    background-color: #B9FF66
+    color: #191A23
+    font-size: 1.5rem
+    font-weight: 500
+    line-height: 1.25
+
+  &__badge-mobile
+    display: none
+
+  &__title
+    margin: 0
+    color: #FFFFFF
+    font-size: clamp(1.5rem, 2.5vw, 2rem)
+    font-weight: 500
+    line-height: 1.25
+
+  &__text
+    margin: 0
+    color: #F3F3F3
+    font-size: 1.0625rem
+    line-height: 1.55
+
+  &__link
+    display: inline-flex
+    align-items: center
+    gap: 0.75rem
+    margin-top: 0.25rem
+    color: #B9FF66
+    font-size: 1.125rem
+    font-weight: 500
+    text-decoration: none
+    transition: opacity 0.2s ease, transform 0.2s ease
+
+    &:hover,
+    &:focus-visible
+      opacity: 0.85
+      transform: translateX(0.2rem)
+
+  &__arrow
+    display: inline-flex
+    align-items: center
+    justify-content: center
+    width: 2.25rem
+    height: 2.25rem
+    border-radius: 50%
+    background-color: #B9FF66
+    flex-shrink: 0
+
+    img,
+    svg
+      width: 1rem
+      height: 1rem
+      display: block
+      filter: brightness(0) saturate(100%)
+
+  &__metrics
+    display: grid
+    grid-template-columns: repeat(2, minmax(0, 1fr))
+    gap: 1.25rem
+    margin: 0
+    padding: 0
+    list-style: none
+    min-width: 0
+
+  &__metric
+    display: flex
+    flex-direction: column
+    justify-content: center
+    align-items: center
+    text-align: center
+    gap: 0.5rem
+    padding: 1.75rem 1.25rem
+    border-radius: 1.5rem
+    background-color: #FFFFFF
+    color: #191A23
+    min-width: 0
+
+  &__value
+    font-size: clamp(2rem, 3vw, 2.5rem)
+    font-weight: 500
+    line-height: 1.1
+
+  &__caption
+    font-size: 0.95rem
+    line-height: 1.35
+
+  @media (max-width: 991.98px)
+    &__box
+      grid-template-columns: minmax(0, 1fr)
+      padding: 2.25rem 1.75rem
+      border-radius: 2rem
+      gap: 2rem
+
+  @media (max-width: 575.98px)
+    &__box
+      padding: 2rem 1.5rem
+      border-radius: 2.25rem
+      gap: 1.5rem
+
+    &__star
+      display: block
+
+    &__badge
+      padding: 0
+      background-color: transparent
+      color: #B9FF66
+      font-size: 1rem
+      letter-spacing: 0.04em
+
+    &__badge-desktop
+      display: none
+
+    &__badge-mobile
+      display: inline
+
+    &__text
+      font-size: 1rem
+
+    &__metrics
+      grid-template-columns: minmax(0, 1fr)
+      gap: 1rem
+
+    &__metric
+      padding: 1.5rem 1.25rem
+      border-radius: 1.375rem
+
+// 3. All Success Stories
+.all-stories
+  &__grid
+    display: grid
+    grid-template-columns: repeat(3, minmax(0, 1fr))
+    padding: 2.75rem 1.5rem
+    border: 1px solid #191A23
+    border-radius: 2.8125rem
+    background-color: #FFFFFF
+    box-shadow: 0 5px 0 #191A23
+
+  &__card
+    display: flex
+    flex-direction: column
+    justify-content: space-between
+    gap: 1.25rem
+    padding: 2rem 2.25rem
+    min-width: 0
+
+    &:nth-child(3n + 2),
+    &:nth-child(3n + 3)
+      border-left: 1px solid #191A23
+
+    &:nth-child(n + 4)
+      border-top: 1px solid #191A23
+
+  &__title
+    margin: 0
+    color: #191A23
+    font-size: 1.5rem
+    font-weight: 500
+    line-height: 1.25
+
+  &__text
+    margin: 0
+    color: #191A23
+    font-size: 1rem
+    line-height: 1.5
+
+  &__link
+    display: inline-flex
+    align-items: center
+    gap: 0.75rem
+    align-self: flex-start
+    color: #191A23
+    font-size: 1.125rem
+    font-weight: 500
+    text-decoration: none
+    transition: opacity 0.2s ease, transform 0.2s ease
+
+    &:hover,
+    &:focus-visible
+      opacity: 0.8
+      transform: translateX(0.2rem)
+
+  &__arrow
+    display: inline-flex
+    align-items: center
+    justify-content: center
+    width: 2.25rem
+    height: 2.25rem
+    border-radius: 50%
+    background-color: #B9FF66
+    flex-shrink: 0
+
+    img,
+    svg
+      width: 1rem
+      height: 1rem
+      display: block
+      filter: brightness(0) saturate(100%)
+
+  @media (max-width: 1199.98px)
+    &__card
+      padding: 1.75rem 1.5rem
+
+  @media (max-width: 991.98px)
+    &__grid
+      grid-template-columns: minmax(0, 1fr)
+      gap: 1.25rem
+      padding: 0
+      border: 0
+      border-radius: 0
+      background-color: transparent
+      box-shadow: none
+
+    &__card
+      padding: 2rem 1.75rem
+      border: 1px solid #191A23
+      border-radius: 2.25rem
+      background-color: #FFFFFF
+      box-shadow: 0 5px 0 #191A23
+
+      &:nth-child(3n + 2),
+      &:nth-child(3n + 3)
+        border-left: 1px solid #191A23
+
+      &:nth-child(n + 4)
+        border-top: 1px solid #191A23
+
+  @media (max-width: 575.98px)
+    &__card
+      padding: 1.75rem 1.5rem
+      border-radius: 2rem
+      gap: 1rem
+
+    &__title
+      font-size: 1.375rem
+
+    &__link
+      font-size: 1rem
+
+// 4. Testimonials
+.cases-testimonials
+  &__box
+    padding: 4rem 0 3rem
+    border-radius: 2.8125rem
+    background-color: #191A23
+    color: #FFFFFF
+    overflow: hidden
+
+  &__track
+    display: flex
+    align-items: flex-start
+    gap: 2.5rem
+    overflow-x: auto
+    scroll-snap-type: x mandatory
+    scroll-behavior: smooth
+    scrollbar-width: none
+    padding-inline: calc((100% - min(46rem, 90vw)) / 2)
+    cursor: grab
+
+    &::-webkit-scrollbar
+      display: none
+
+    &:active
+      cursor: grabbing
+
+  &__slide
+    flex: 0 0 min(46rem, 90vw)
+    scroll-snap-align: center
+    min-width: 0
+    opacity: 0.55
+    transition: opacity 0.25s ease
+
+    &.is-active
+      opacity: 1
+
+  &__bubble
+    position: relative
+    margin: 0
+    padding: 2.25rem 2.5rem
+    border: 1px solid #B9FF66
+    border-radius: 2.25rem
+    color: #FFFFFF
+    font-size: 1rem
+    line-height: 1.55
+
+    &::after
+      content: ""
+      position: absolute
+      left: 3.25rem
+      bottom: -0.78rem
+      width: 1.5rem
+      height: 1.5rem
+      background-color: #191A23
+      border-right: 1px solid #B9FF66
+      border-bottom: 1px solid #B9FF66
+      transform: rotate(45deg)
+
+  &__author
+    display: flex
+    flex-direction: column
+    gap: 0.15rem
+    margin-top: 1.75rem
+    padding-left: 3.5rem
+
+  &__name
+    color: #B9FF66
+    font-size: 1.125rem
+    font-weight: 500
+
+  &__role
+    color: #FFFFFF
+    font-size: 0.95rem
+
+  &__controls
+    display: flex
+    align-items: center
+    justify-content: center
+    gap: 6rem
+    margin-top: 4rem
+
+  &__nav
+    background: transparent
+    border: 0
+    color: #FFFFFF
+    font-size: 1.5rem
+    line-height: 1
+    cursor: pointer
+    opacity: 0.45
+    transition: opacity 0.2s ease, color 0.2s ease
+
+    &:hover,
+    &:focus-visible
+      opacity: 1
+      color: #B9FF66
+
+  &__dots
+    display: flex
+    align-items: center
+    gap: 1rem
+
+  &__dot
+    width: 0.875rem
+    height: 0.875rem
+    padding: 0
+    border: 0
+    background-color: #FFFFFF
+    cursor: pointer
+    clip-path: polygon(0% 0%, 50% 22%, 100% 0%, 78% 50%, 100% 100%, 50% 78%, 0% 100%, 22% 50%)
+    transition: background-color 0.2s ease, transform 0.2s ease
+
+    &.is-active
+      background-color: #B9FF66
+      transform: scale(1.15)
+
+  @media (max-width: 991.98px)
+    &__box
+      padding: 2.5rem 1.5rem
+      border-radius: 2rem
+
+    &__track
+      grid-template-columns: minmax(0, 1fr)
+
+    &__slide--side
+      display: none
+
+    &__controls
+      gap: 2.5rem
+      margin-top: 2.5rem
+
+  @media (max-width: 767.98px)
+    display: none
+
+// 5. CTA Banner
+.cases-cta
+  &__box
+    display: grid
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr)
+    align-items: center
+    gap: 2.5rem
+    padding: 3.5rem 4rem
+    border-radius: 2.8125rem
+    background-color: #B9FF66
+
+  &__content
+    max-width: 34rem
+    min-width: 0
+
+  &__title
+    margin: 0 0 1.25rem
+    color: #191A23
+    font-size: clamp(1.75rem, 3vw, 2.25rem)
+    font-weight: 500
+    line-height: 1.2
+
+  &__text
+    margin: 0 0 2rem
+    color: #191A23
+    font-size: 1.125rem
+    line-height: 1.5
+
+  &__media
+    display: flex
+    justify-content: center
+    align-items: center
+    min-width: 0
+
+    img,
+    svg
+      width: 100%
+      max-width: 22rem
+      height: auto
+
+  @media (max-width: 991.98px)
+    &__box
+      grid-template-columns: minmax(0, 1fr)
+      padding: 2.25rem 1.75rem
+      border-radius: 2rem
+      gap: 2rem
+
+  @media (max-width: 575.98px)
+    &__box
+      padding: 2.25rem 1.5rem
+      border-radius: 2.25rem
+      text-align: center
+      gap: 1.75rem
+
+    &__title
+      font-size: 1.625rem
+
+    &__text
+      font-size: 1rem
+      margin-bottom: 1.5rem
+
+    &__btn
+      width: 100%
+      justify-content: center
+
+    &__media
+      img,
+      svg
+        max-width: 17.5rem
