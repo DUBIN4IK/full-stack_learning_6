@@ -1,0 +1,452 @@
+@use "../lib" as *
+
+.blog-page
+  max-width: 77.5rem
+  margin: 0 auto
+  padding: 1.5rem 1.25rem 5.5rem
+  overflow-x: clip
+
+  > * + *
+    margin-top: 2.5rem
+
+  > section + section
+    margin-top: 6rem
+
+  @media (max-width: 991.98px)
+    > section + section
+      margin-top: 4.5rem
+
+  @media (max-width: 767.98px)
+    padding: 1rem 1rem 4rem
+
+    > * + *
+      margin-top: 1.75rem
+
+    > section + section
+      margin-top: 3.75rem
+
+  @media (max-width: 575.98px)
+    padding: 0.75rem 0.875rem 3.25rem
+
+    > section + section
+      margin-top: 3.25rem
+
+// 1. Hero
+.blog-hero
+  &__box
+    display: grid
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr)
+    align-items: center
+    gap: 3rem
+    padding: 3.5rem 3.75rem
+    border-radius: 2.8125rem
+    background-color: #F3F3F3
+
+  &__media
+    display: flex
+    justify-content: center
+    align-items: center
+    min-width: 0
+
+    img,
+    svg
+      width: 100%
+      max-width: 24rem
+      height: auto
+
+  &__content
+    min-width: 0
+
+  &__tags
+    display: flex
+    flex-wrap: wrap
+    gap: 0.625rem
+    margin: 0 0 1.25rem
+    padding: 0
+    list-style: none
+
+  &__tag
+    padding: 0.25rem 0.75rem
+    border-radius: 0.45rem
+    background-color: #FFFFFF
+    color: #191A23
+    font-size: 0.875rem
+    font-weight: 500
+    line-height: 1.2
+
+  &__title
+    margin: 0 0 1.25rem
+    color: #191A23
+    font-size: clamp(2rem, 3.6vw, 3rem)
+    font-weight: 500
+    line-height: 1.18
+
+  &__lead
+    max-width: 34rem
+    margin: 0
+    color: #191A23
+    font-size: 1.0625rem
+    line-height: 1.55
+
+  @media (max-width: 991.98px)
+    &__box
+      grid-template-columns: minmax(0, 1fr)
+      padding: 2.25rem 1.75rem
+      border-radius: 2rem
+      gap: 2rem
+
+    &__media
+      order: -1
+
+  @media (max-width: 767.98px)
+    &__box
+      display: flex
+      flex-direction: column
+      align-items: stretch
+      padding: 0
+      border-radius: 0
+      background-color: transparent
+      gap: 1.25rem
+
+    &__content
+      display: contents
+
+    &__tags
+      order: 1
+      margin-bottom: 0
+
+    &__tag
+      background-color: #F3F3F3
+
+    &__title
+      order: 2
+      margin: 0
+
+    &__media
+      order: 3
+
+      img,
+      svg
+        max-width: 20rem
+
+    &__lead
+      order: 4
+      max-width: none
+      font-size: 1rem
+
+// 2. Author & Font Size Bar
+.blog-meta
+  display: flex
+  align-items: center
+  justify-content: space-between
+  gap: 1rem
+  padding-bottom: 1.5rem
+  border-bottom: 1px solid #191A23
+
+  &__author
+    display: flex
+    align-items: center
+    gap: 1rem
+    min-width: 0
+
+  &__avatar
+    display: inline-flex
+    align-items: center
+    justify-content: center
+    width: 3.5rem
+    height: 3.5rem
+    flex-shrink: 0
+
+    img
+      width: 100%
+      height: 100%
+      object-fit: contain
+      display: block
+
+  &__author-info
+    display: flex
+    flex-direction: column
+    gap: 0.15rem
+
+  &__author-name
+    color: #191A23
+    font-size: 1.125rem
+    font-weight: 500
+    line-height: 1.25
+
+  &__author-role
+    color: #191A23
+    font-size: 0.9375rem
+    line-height: 1.3
+
+  &__font-controls
+    display: inline-flex
+    align-items: baseline
+    gap: 0.35rem
+
+  &__font-btn
+    padding: 0 0.1rem
+    border: 0
+    background: transparent
+    color: #C7C7CC
+    font-family: inherit
+    font-weight: 500
+    line-height: 1
+    cursor: pointer
+    transition: color 0.2s ease
+
+    &--lg
+      font-size: 1.5rem
+
+    &--md
+      font-size: 1.25rem
+
+    &--sm
+      font-size: 0.9375rem
+
+    &:hover,
+    &:focus-visible,
+    &.is-active
+      color: #191A23
+
+// 3. Article Body
+.blog-article
+  max-width: 62rem
+  margin-inline: auto
+  color: #191A23
+
+  > * + *
+    margin-top: 1.25rem
+
+  h2
+    margin-top: 2.5rem
+    margin-bottom: 1rem
+    color: #191A23
+    font-size: clamp(1.375rem, 2.4vw, 1.875rem)
+    font-weight: 500
+    line-height: 1.25
+
+  p
+    margin: 0
+    font-size: 1.0625rem
+    line-height: 1.65
+
+  &__intro
+    font-size: 1.125rem
+    line-height: 1.65
+
+  &__quote
+    margin: 1.75rem 0
+    padding: 0.25rem 0 0.25rem 1.5rem
+    border-left: 3px solid #B9FF66
+
+    p
+      font-size: 1.125rem
+      font-weight: 500
+      line-height: 1.55
+
+  &__list
+    display: flex
+    flex-direction: column
+    gap: 0.75rem
+    margin: 1.25rem 0 0
+    padding-left: 1.25rem
+    font-size: 1.0625rem
+    line-height: 1.55
+
+  &__end-mark
+    display: flex
+    justify-content: center
+    margin-top: 2.5rem
+
+    img
+      width: 1.25rem
+      height: 1.25rem
+      display: block
+
+  &--text-lg
+    p,
+    .blog-article__list
+      font-size: 1.1875rem
+
+    .blog-article__intro
+      font-size: 1.25rem
+
+  &--text-sm
+    p,
+    .blog-article__list
+      font-size: 0.9375rem
+
+    .blog-article__intro
+      font-size: 1rem
+
+  @media (max-width: 767.98px)
+    h2
+      margin-top: 2rem
+      font-size: 1.375rem
+
+    p,
+    &__intro,
+    &__list
+      font-size: 1rem
+
+// Stats Grid inside Article
+.blog-stats
+  display: grid
+  grid-template-columns: repeat(2, minmax(0, 1fr))
+  gap: 1.25rem
+  margin-top: 1.5rem
+
+  &__card
+    display: flex
+    flex-direction: column
+    justify-content: center
+    gap: 0.5rem
+    padding: 1.75rem 2rem
+    border: 1px solid #191A23
+    border-radius: 1.5rem
+    color: #191A23
+    min-width: 0
+
+    &--light
+      background-color: #FFFFFF
+      box-shadow: 0 5px 0 #191A23
+
+    &--lime
+      background-color: #B9FF66
+
+    &--muted
+      background-color: #F3F3F3
+
+    &--dark
+      background-color: #191A23
+      color: #FFFFFF
+
+  &__value
+    font-size: clamp(2rem, 3.2vw, 2.5rem)
+    font-weight: 500
+    line-height: 1.1
+
+  &__label
+    font-size: 0.975rem
+    line-height: 1.45
+
+  @media (max-width: 639.98px)
+    grid-template-columns: minmax(0, 1fr)
+    gap: 1rem
+
+    &__card
+      padding: 1.5rem 1.375rem
+      border-radius: 1.375rem
+
+// 4. Explore More Insights
+.blog-more
+  &__grid
+    display: grid
+    grid-template-columns: repeat(3, minmax(0, 1fr))
+    padding: 2.75rem 1.5rem
+    border: 1px solid #191A23
+    border-radius: 2.8125rem
+    background-color: #FFFFFF
+    box-shadow: 0 5px 0 #191A23
+
+  &__card
+    display: flex
+    flex-direction: column
+    justify-content: space-between
+    gap: 1.25rem
+    padding: 2rem 2.25rem
+    min-width: 0
+
+    &:nth-child(3n + 2),
+    &:nth-child(3n + 3)
+      border-left: 1px solid #191A23
+
+    &:nth-child(n + 4)
+      border-top: 1px solid #191A23
+
+  &__title
+    margin: 0
+    color: #191A23
+    font-size: 1.375rem
+    font-weight: 500
+    line-height: 1.25
+
+  &__text
+    margin: 0
+    color: #191A23
+    font-size: 1rem
+    line-height: 1.5
+
+  &__link
+    display: inline-flex
+    align-items: center
+    gap: 0.75rem
+    align-self: flex-start
+    color: #191A23
+    font-size: 1.125rem
+    font-weight: 500
+    text-decoration: none
+    transition: opacity 0.2s ease, transform 0.2s ease
+
+    &:hover,
+    &:focus-visible
+      opacity: 0.8
+      transform: translateX(0.2rem)
+
+  &__arrow
+    display: inline-flex
+    align-items: center
+    justify-content: center
+    width: 2.25rem
+    height: 2.25rem
+    border-radius: 50%
+    background-color: #B9FF66
+    flex-shrink: 0
+
+    img,
+    svg
+      width: 1rem
+      height: 1rem
+      display: block
+      filter: brightness(0) saturate(100%)
+
+  @media (max-width: 1199.98px)
+    &__card
+      padding: 1.75rem 1.5rem
+
+  @media (max-width: 991.98px)
+    &__grid
+      grid-template-columns: minmax(0, 1fr)
+      gap: 1.25rem
+      padding: 0
+      border: 0
+      border-radius: 0
+      background-color: transparent
+      box-shadow: none
+
+    &__card
+      padding: 2rem 1.75rem
+      border: 1px solid #191A23
+      border-radius: 2.25rem
+      background-color: #FFFFFF
+      box-shadow: 0 5px 0 #191A23
+
+      &:nth-child(3n + 2),
+      &:nth-child(3n + 3)
+        border-left: 1px solid #191A23
+
+      &:nth-child(n + 4)
+        border-top: 1px solid #191A23
+
+  @media (max-width: 575.98px)
+    &__card
+      padding: 1.75rem 1.5rem
+      border-radius: 2rem
+      gap: 1rem
+
+    &__title
+      font-size: 1.25rem
+
+    &__link
+      font-size: 1rem
