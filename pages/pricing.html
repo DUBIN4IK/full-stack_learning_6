@@ -1,0 +1,441 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Positivus Pricing — Competitive Pricing for Exceptional Results"
+    />
+    <link
+      rel="icon"
+      href="../assets/icons/star.svg"
+      type="image/svg+xml"
+      sizes="any"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../dist/styles/style.min.css" />
+    <title>Pricing — Positivus</title>
+  </head>
+  <body class="tw-min-h-screen">
+    <header class="header">
+      <div class="header__inner">
+        <a class="header__logo" href="../index.html">
+          <img src="../assets/branding/logo-dark.svg" alt="Positivus" />
+        </a>
+
+        <nav class="header__nav" aria-label="Primary">
+          <ul class="header__list">
+            <li><a href="./about.html">About us</a></li>
+            <li><a href="./services.html">Services</a></li>
+            <li><a href="./cases.html">Use Cases</a></li>
+            <li><a href="./pricing.html" aria-current="page">Pricing</a></li>
+            <li><a href="./blog.html">Blog</a></li>
+          </ul>
+          <button class="button button--secondary header__cta" type="button">
+            Request a quote
+          </button>
+        </nav>
+
+        <button
+          class="header__burger"
+          type="button"
+          aria-label="Toggle menu"
+          aria-expanded="false"
+        >
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </button>
+      </div>
+    </header>
+
+    <main class="pricing-page">
+      <!-- 1. Plans -->
+      <section class="pricing-plans" aria-labelledby="pricing-heading">
+        <div class="pricing-plans__head">
+          <h1 id="pricing-heading" class="pricing-plans__title">Pricing</h1>
+          <p class="pricing-plans__lead">
+            Elevate Your Online Presence: Competitive Pricing for Exceptional
+            Results
+          </p>
+        </div>
+
+        <div class="pricing-plans__grid">
+          <!-- Basic Plan -->
+          <article class="pricing-card">
+            <div class="pricing-card__top">
+              <div class="pricing-card__header">
+                <h2 class="pricing-card__name">Basic Plan</h2>
+              </div>
+
+              <p class="pricing-card__price">
+                <span class="pricing-card__amount">$500</span>
+                <span class="pricing-card__period">/month</span>
+              </p>
+
+              <div class="pricing-card__actions">
+                <a
+                  class="button button--primary pricing-card__btn"
+                  href="../index.html#contact"
+                  >Get Started</a
+                >
+                <a
+                  class="button button--secondary pricing-card__btn"
+                  href="../index.html#contact"
+                  >Request a quote</a
+                >
+              </div>
+            </div>
+
+            <hr class="pricing-card__divider" />
+
+            <ul class="pricing-card__features">
+              <li>Website optimization</li>
+              <li>Social media setup and management (1 platform)</li>
+              <li>Monthly progress report</li>
+              <li>Email support</li>
+              <li>Basic competitor analysis</li>
+              <li>Initial SEO audit</li>
+            </ul>
+          </article>
+
+          <!-- Pro Plan -->
+          <article class="pricing-card pricing-card--featured">
+            <div class="pricing-card__top">
+              <div class="pricing-card__header">
+                <h2 class="pricing-card__name">Pro Plan</h2>
+                <span class="pricing-card__badge">Popular</span>
+              </div>
+
+              <p class="pricing-card__price">
+                <span class="pricing-card__amount">$1000</span>
+                <span class="pricing-card__period">/month</span>
+              </p>
+
+              <div class="pricing-card__actions">
+                <a
+                  class="button button--tertiary pricing-card__btn"
+                  href="../index.html#contact"
+                  >Get Started</a
+                >
+                <a
+                  class="button pricing-card__btn pricing-card__btn--outline-light"
+                  href="../index.html#contact"
+                  >Request a quote</a
+                >
+              </div>
+            </div>
+
+            <hr class="pricing-card__divider" />
+
+            <ul class="pricing-card__features">
+              <li>Includes all from the Basic Plan</li>
+              <li>Social media setup and management (up to 3 platforms)</li>
+              <li>PPC ad campaign management</li>
+              <li>Email and phone support</li>
+              <li>On-page SEO improvements</li>
+              <li>Monthly content recommendations</li>
+            </ul>
+          </article>
+
+          <!-- Elite Plan -->
+          <article class="pricing-card">
+            <div class="pricing-card__top">
+              <div class="pricing-card__header">
+                <h2 class="pricing-card__name">Elite Plan</h2>
+              </div>
+
+              <p class="pricing-card__price">
+                <span class="pricing-card__amount">$2000</span>
+                <span class="pricing-card__period">/month</span>
+              </p>
+
+              <div class="pricing-card__actions">
+                <a
+                  class="button button--primary pricing-card__btn"
+                  href="../index.html#contact"
+                  >Get Started</a
+                >
+                <a
+                  class="button button--secondary pricing-card__btn"
+                  href="../index.html#contact"
+                  >Request a quote</a
+                >
+              </div>
+            </div>
+
+            <hr class="pricing-card__divider" />
+
+            <ul class="pricing-card__features">
+              <li>Includes all from the Pro Plan</li>
+              <li>Website design and development</li>
+              <li>Comprehensive SEO strategy</li>
+              <li>Social media setup and management (up to 5 platforms)</li>
+              <li>Content marketing strategy and implementation</li>
+              <li>In-depth analytics and reporting</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- 2. FAQ -->
+      <section class="pricing-faq" aria-labelledby="pricing-faq-heading">
+        <div class="pricing-faq__head">
+          <h2 id="pricing-faq-heading" class="pricing-faq__title">
+            <span>Frequently Asked</span>
+            <span>Questions</span>
+          </h2>
+        </div>
+
+        <div class="pricing-faq__list">
+          <article class="process-item pricing-faq__item is-open">
+            <h3 class="process-item__heading">
+              <button
+                class="process-item__trigger"
+                type="button"
+                aria-expanded="true"
+                aria-controls="faq-panel-1"
+              >
+                <span class="pricing-faq__question"
+                  >Are there any additional fees or charges that may
+                  apply?</span
+                >
+                <span class="process-item__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div id="faq-panel-1" class="process-item__panel">
+              <p>
+                Our pricing plans include a wide range of digital marketing
+                services, including website design and development, SEO, PPC
+                advertising, social media marketing, content marketing, and
+                more. We also offer custom packages that can be tailored to meet
+                the specific needs of your business.
+              </p>
+            </div>
+          </article>
+
+          <article class="process-item pricing-faq__item">
+            <h3 class="process-item__heading">
+              <button
+                class="process-item__trigger"
+                type="button"
+                aria-expanded="false"
+                aria-controls="faq-panel-2"
+              >
+                <span class="pricing-faq__question"
+                  >Can I change or cancel my plan at any time?</span
+                >
+                <span class="process-item__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div id="faq-panel-2" class="process-item__panel" hidden>
+              <p>
+                Yes, you can upgrade, downgrade, or cancel your subscription at
+                any time with 14 days' notice before your next billing cycle.
+                There are no long-term lock-in penalties on standard monthly
+                plans.
+              </p>
+            </div>
+          </article>
+
+          <article class="process-item pricing-faq__item">
+            <h3 class="process-item__heading">
+              <button
+                class="process-item__trigger"
+                type="button"
+                aria-expanded="false"
+                aria-controls="faq-panel-3"
+              >
+                <span class="pricing-faq__question"
+                  >Do you offer a free trial or consultation?</span
+                >
+                <span class="process-item__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div id="faq-panel-3" class="process-item__panel" hidden>
+              <p>
+                We offer a complimentary 30-minute strategy consultation and
+                preliminary website audit so you can review our recommendations
+                before choosing a plan.
+              </p>
+            </div>
+          </article>
+
+          <article class="process-item pricing-faq__item">
+            <h3 class="process-item__heading">
+              <button
+                class="process-item__trigger"
+                type="button"
+                aria-expanded="false"
+                aria-controls="faq-panel-4"
+              >
+                <span class="pricing-faq__question"
+                  >How do you bill and invoice your clients?</span
+                >
+                <span class="process-item__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div id="faq-panel-4" class="process-item__panel" hidden>
+              <p>
+                Clients are billed monthly in advance via automated invoice,
+                with support for major credit cards, ACH transfers, and wire
+                payments. Detailed itemized statements are provided each cycle.
+              </p>
+            </div>
+          </article>
+
+          <article class="process-item pricing-faq__item">
+            <h3 class="process-item__heading">
+              <button
+                class="process-item__trigger"
+                type="button"
+                aria-expanded="false"
+                aria-controls="faq-panel-5"
+              >
+                <span class="pricing-faq__question"
+                  >Are your services guaranteed to deliver results?</span
+                >
+                <span class="process-item__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div id="faq-panel-5" class="process-item__panel" hidden>
+              <p>
+                While specific search rankings and ad auction outcomes depend on
+                market dynamics, we establish clear KPIs upfront and provide
+                transparent monthly reporting with continuous optimization.
+              </p>
+            </div>
+          </article>
+
+          <article class="process-item pricing-faq__item">
+            <h3 class="process-item__heading">
+              <button
+                class="process-item__trigger"
+                type="button"
+                aria-expanded="false"
+                aria-controls="faq-panel-6"
+              >
+                <span class="pricing-faq__question"
+                  >Do you offer contract-based or monthly retainer-based
+                  pricing?</span
+                >
+                <span class="process-item__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div id="faq-panel-6" class="process-item__panel" hidden>
+              <p>
+                We offer both flexible month-to-month retainers and custom
+                6- or 12-month growth contracts for businesses seeking dedicated
+                multi-channel execution.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer__inner">
+        <div class="footer__top">
+          <a class="footer__logo" href="../index.html">
+            <img src="../assets/branding/logo-light.svg" alt="Positivus" />
+          </a>
+
+          <nav class="footer__nav" aria-label="Footer">
+            <ul class="footer__list">
+              <li><a href="./about.html">About us</a></li>
+              <li><a href="./services.html">Services</a></li>
+              <li><a href="./cases.html">Use Cases</a></li>
+              <li><a href="./pricing.html" aria-current="page">Pricing</a></li>
+              <li><a href="./blog.html">Blog</a></li>
+            </ul>
+          </nav>
+
+          <ul class="footer__socials" aria-label="Social media">
+            <li>
+              <a href="#" aria-label="LinkedIn">
+                <img
+                  src="../assets/icons/source/linkedin-circle.svg"
+                  alt=""
+                  aria-hidden="true"
+                />
+              </a>
+            </li>
+            <li>
+              <a href="#" aria-label="Facebook">
+                <img
+                  src="../assets/icons/source/facebook-circle.svg"
+                  alt=""
+                  aria-hidden="true"
+                />
+              </a>
+            </li>
+            <li>
+              <a href="#" aria-label="Twitter">
+                <img
+                  src="../assets/icons/source/twitter-circle.svg"
+                  alt=""
+                  aria-hidden="true"
+                />
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer__middle">
+          <div class="footer__contacts">
+            <h2 class="footer__contacts-title">Contact us:</h2>
+            <address class="footer__address">
+              <p>
+                Email:
+                <a href="mailto:info@positivus.com">info@positivus.com</a>
+              </p>
+              <p>Phone: <a href="tel:5555678901">555-567-8901</a></p>
+              <p>
+                Address: 1234 Main St
+                <br />
+                Moonstone City, Stardust State 12345
+              </p>
+            </address>
+          </div>
+
+          <form class="footer__subscribe" action="#" method="post">
+            <label class="visually-hidden" for="footer-email">
+              Email address
+            </label>
+            <input
+              id="footer-email"
+              class="footer__input"
+              type="email"
+              name="email"
+              placeholder="Email"
+              autocomplete="email"
+              required
+            />
+            <button
+              class="button button--tertiary footer__submit"
+              type="submit"
+            >
+              Subscribe to news
+            </button>
+          </form>
+        </div>
+
+        <div class="footer__bottom">
+          <p class="footer__copyright">
+            © 2026 Positivus. All Rights Reserved.
+          </p>
+          <a class="footer__policy" href="./privacy.html">Privacy Policy</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="../dist/scripts/main.min.js"></script>
+  </body>
+</html>

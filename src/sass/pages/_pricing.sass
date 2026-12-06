@@ -1,0 +1,365 @@
+@use "../lib" as *
+
+.pricing-page
+  max-width: 77.5rem
+  margin: 0 auto
+  padding: 2.5rem 1.25rem 5.5rem
+  overflow-x: clip
+
+  > section + section
+    margin-top: 6rem
+
+  @media (max-width: 991.98px)
+    > section + section
+      margin-top: 4.5rem
+
+  @media (max-width: 767.98px)
+    padding: 1.5rem 1rem 4rem
+
+    > section + section
+      margin-top: 3.75rem
+
+  @media (max-width: 575.98px)
+    padding: 1rem 0.875rem 3.25rem
+
+    > section + section
+      margin-top: 3.25rem
+
+// 1. Pricing Plans
+.pricing-plans
+  &__head
+    max-width: 31rem
+    margin-bottom: 3.5rem
+
+  &__title
+    margin: 0 0 1.25rem
+    color: #191A23
+    font-size: clamp(2.5rem, 4.5vw, 3.75rem)
+    font-weight: 500
+    line-height: 1.1
+
+  &__lead
+    margin: 0
+    color: #191A23
+    font-size: 1.125rem
+    line-height: 1.5
+
+  &__grid
+    display: grid
+    grid-template-columns: repeat(3, minmax(0, 1fr))
+    gap: 2.25rem
+    align-items: stretch
+
+  @media (max-width: 1199.98px)
+    &__grid
+      gap: 1.5rem
+
+  @media (max-width: 991.98px)
+    &__head
+      margin-bottom: 2.5rem
+
+    &__grid
+      grid-template-columns: minmax(0, 1fr)
+      gap: 1.75rem
+
+  @media (max-width: 575.98px)
+    &__head
+      margin-bottom: 2rem
+
+    &__lead
+      font-size: 1rem
+
+.pricing-card
+  display: flex
+  flex-direction: column
+  padding: 2.5rem 2.25rem 2.75rem
+  border: 1px solid #191A23
+  border-radius: 2.8125rem
+  background-color: #FFFFFF
+  color: #191A23
+  box-shadow: 0 5px 0 #191A23
+  min-width: 0
+
+  &__top
+    display: flex
+    flex-direction: column
+
+  &__header
+    display: flex
+    align-items: center
+    justify-content: space-between
+    gap: 0.75rem
+    margin-bottom: 1.25rem
+
+  &__name
+    margin: 0
+    font-size: 1.75rem
+    font-weight: 500
+    line-height: 1.2
+
+  &__badge
+    display: inline-flex
+    align-items: center
+    padding: 0.25rem 0.75rem
+    border-radius: 1rem
+    background-color: #B9FF66
+    color: #191A23
+    font-size: 0.875rem
+    font-weight: 500
+    line-height: 1.2
+    flex-shrink: 0
+
+  &__price
+    display: flex
+    align-items: baseline
+    gap: 0.5rem
+    margin: 0 0 1.75rem
+
+  &__amount
+    font-size: clamp(2.5rem, 3.5vw, 3.125rem)
+    font-weight: 500
+    line-height: 1
+
+  &__period
+    font-size: 1.0625rem
+    font-weight: 400
+    opacity: 0.9
+
+  &__actions
+    display: flex
+    flex-direction: column
+    gap: 1rem
+
+  &__btn
+    width: 100%
+    justify-content: center
+    text-align: center
+
+    &--outline-light
+      border: 1px solid #FFFFFF
+      background-color: transparent
+      color: #FFFFFF
+
+      &:hover,
+      &:focus-visible
+        background-color: #FFFFFF
+        color: #191A23
+
+  &__divider
+    width: 100%
+    height: 1px
+    margin: 2rem 0
+    border: 0
+    background-color: #191A23
+
+  &__features
+    display: flex
+    flex-direction: column
+    gap: 1.125rem
+    margin: 0
+    padding: 0
+    list-style: none
+
+    li
+      position: relative
+      padding-left: 2.25rem
+      font-size: 1rem
+      line-height: 1.45
+
+      &::before
+        content: ""
+        position: absolute
+        left: 0
+        top: 0.1rem
+        width: 1.375rem
+        height: 1.375rem
+        border-radius: 50%
+        background-color: #B9FF66
+
+      &::after
+        content: ""
+        position: absolute
+        left: 0.48rem
+        top: 0.42rem
+        width: 0.42rem
+        height: 0.72rem
+        border-right: 2px solid #191A23
+        border-bottom: 2px solid #191A23
+        transform: rotate(45deg)
+
+  &--featured
+    background-color: #191A23
+    color: #FFFFFF
+
+    .pricing-card__divider
+      background-color: rgba(255, 255, 255, 0.35)
+
+    .button--tertiary
+      border: 1px solid #B9FF66
+
+      &:hover,
+      &:focus-visible
+        border-color: #FFFFFF
+        background-color: #191A23
+        color: #FFFFFF
+
+  @media (max-width: 1199.98px)
+    padding: 2rem 1.625rem 2.25rem
+
+  @media (max-width: 575.98px)
+    padding: 2rem 1.5rem 2.25rem
+    border-radius: 2.25rem
+
+    &__name
+      font-size: 1.5rem
+
+    &__divider
+      margin: 1.75rem 0
+
+// 2. FAQ
+.pricing-faq
+  &__head
+    margin-bottom: 3.5rem
+
+  &__title
+    display: inline-flex
+    flex-direction: column
+    align-items: flex-start
+    gap: 0.15rem
+    margin: 0
+    font-size: clamp(1.875rem, 3.2vw, 2.5rem)
+    font-weight: 500
+    line-height: 1.15
+
+    span
+      display: inline-block
+      padding: 0.2rem 0.55rem
+      border-radius: 0.45rem
+      background-color: #B9FF66
+      color: #191A23
+
+  &__list
+    display: flex
+    flex-direction: column
+    gap: 1.5rem
+
+  &__item
+    padding: 2.25rem 2.75rem
+    border: 1px solid #191A23
+    border-radius: 2.8125rem
+    background-color: #F3F3F3
+    box-shadow: 0 5px 0 #191A23
+    transition: background-color 0.25s ease
+
+    &.is-open
+      background-color: #B9FF66
+
+      .process-item__panel
+        margin-top: 1.5rem
+        padding-top: 1.5rem
+        border-top: 1px solid #191A23
+
+      .process-item__icon::after
+        transform: translate(-50%, -50%) scaleY(0)
+
+    .process-item__heading
+      margin: 0
+
+    .process-item__trigger
+      display: flex
+      align-items: center
+      justify-content: space-between
+      gap: 1.5rem
+      width: 100%
+      padding: 0
+      border: 0
+      background: transparent
+      color: #191A23
+      cursor: pointer
+      text-align: left
+
+    .process-item__icon
+      position: relative
+      display: inline-flex
+      align-items: center
+      justify-content: center
+      flex-shrink: 0
+      width: 2.75rem
+      height: 2.75rem
+      border: 1px solid #191A23
+      border-radius: 50%
+      background-color: transparent
+
+      &::before,
+      &::after
+        content: ""
+        position: absolute
+        left: 50%
+        top: 50%
+        background-color: #191A23
+        transition: transform 0.2s ease
+
+      &::before
+        width: 1rem
+        height: 2px
+        transform: translate(-50%, -50%)
+
+      &::after
+        width: 2px
+        height: 1rem
+        transform: translate(-50%, -50%)
+
+    .process-item__panel
+      color: #191A23
+      font-size: 1.0625rem
+      line-height: 1.55
+
+      &[hidden]
+        display: none
+
+      p
+        margin: 0
+        max-width: 62rem
+
+  &__question
+    font-size: clamp(1.125rem, 2vw, 1.45rem)
+    font-weight: 500
+    line-height: 1.35
+
+  @media (max-width: 767.98px)
+    &__head
+      display: flex
+      justify-content: center
+      margin-bottom: 2.25rem
+
+    &__title
+      align-items: center
+      text-align: center
+
+    &__list
+      gap: 1.125rem
+
+    &__item
+      padding: 1.5rem 1.375rem
+      border-radius: 2.25rem
+
+      &.is-open
+        .process-item__panel
+          margin-top: 1.125rem
+          padding-top: 1.125rem
+
+      .process-item__icon
+        width: 2.25rem
+        height: 2.25rem
+
+        &::before
+          width: 0.85rem
+
+        &::after
+          height: 0.85rem
+
+    &__question
+      font-size: 1.0625rem
+
+    .process-item__panel
+      font-size: 0.975rem
